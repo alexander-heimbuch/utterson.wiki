@@ -1,4 +1,4 @@
-## Default
+## Defaults
 
 By default you can simply place your markdown and static files in the ``content`` directory. To configure this directory adjust the ``contentDir`` attribute with your custom relative path. Utterson follows the presupposition that the content from a specific type is organised in one folder. In this process utterson will distinguish between page, post/category and static files.
 
